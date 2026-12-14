@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ballygunge Pharmacy · prescription counter</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="assistant.css">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <p class="kicker">Demo counter · fictional record</p>
+    <h1>Ballygunge Pharmacy</h1>
+    <p class="lede">The counter's published prescription record. Another agentic site can read it through this site's action bridge, with the owner's permission.</p>
+    <p class="addr">61A Rashbehari Avenue, Kolkata 700026 · <a href="tel:+913324640000">+91 33 2464 0000</a></p>
+  </div>
+</header>
+<main class="wrap">
+  <section aria-labelledby="record-heading">
+    <h2 id="record-heading">Prescription record</h2>
+    <div id="record" class="record"><p class="meta">Reading the record…</p></div>
+  </section>
+
+  <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Ask this counter</h2>
+    <p>Ask what is on the record, what a refill date is, or whether something is in stock.</p>
+    <p class="assistant-note">Your messages and this page's record go to the LLM provider you choose in the settings below. This page changes nothing.</p>
+    <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still read the record above.</p>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-panels">
+        <div data-ns-slot="chat"></div>
+        <div data-ns-slot="agents"></div>
+      </div>
+      <div data-ns-slot="settings"></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap foot"><p>Fictional demo data, built for the Kin Desk project in the Open Agentic Web Challenge. No real patient, prescription or pharmacy.</p></footer>
+</body>
+</html>

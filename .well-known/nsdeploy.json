@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "pharmacy_counter",
+      "front_man": "counter_desk",
+      "aliases": [
+        "pharmacy_counter",
+        "counter_desk"
+      ],
+      "url": "pharmacy_counter"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "demo": true,
+  "note": "Fictional demo record built for Kin Desk. Not a real person, pharmacy or prescription.",
+  "pharmacy": {
+    "name": "Ballygunge Pharmacy",
+    "address": "61A Rashbehari Avenue, Kolkata 700026",
+    "phone": "+91 33 2464 0000",
+    "licence": "WB-KOL-21B-0031 (fictional)"
+  },
+  "as_of": "2026-12-14",
+  "record": {
+    "case_ref": "KD-7F3A",
+    "dispensed": [
+      {
+        "name": "Dolo 650",
+        "molecule": "paracetamol",
+        "strength": "650 mg",
+        "directions": "1 tablet up to three times a day for fever or pain",
+        "prescriber": "Dr A. Banerjee",
+        "last_filled": "2026-12-06",
+        "days_supply": 15,
+        "next_refill": "2026-12-21",
+        "in_stock": true
+      },
+      {
+        "name": "Crocin Advance",
+        "molecule": "paracetamol",
+        "strength": "500 mg",
+        "directions": "1 tablet twice a day for knee pain",
+        "prescriber": "Dr S. Gupta (walk-in)",
+        "last_filled": "2026-12-09",
+        "days_supply": 10,
+        "next_refill": "2026-12-19",
+        "in_stock": true
+      },
+      {
+        "name": "Metformin SR",
+        "molecule": "metformin",
+        "strength": "500 mg",
+        "directions": "1 tablet after dinner",
+        "prescriber": "Dr A. Banerjee",
+        "last_filled": "2026-12-02",
+        "days_supply": 30,
+        "next_refill": "2027-01-01",
+        "in_stock": true
+      },
+      {
+        "name": "Telma 40",
+        "molecule": "telmisartan",
+        "strength": "40 mg",
+        "directions": "1 tablet in the morning",
+        "prescriber": "Dr A. Banerjee",
+        "last_filled": "2026-11-30",
+        "days_supply": 30,
+        "next_refill": "2027-01-04",
+        "in_stock": true
+      },
+      {
+        "name": "Shelcal 500",
+        "molecule": "calcium carbonate",
+        "strength": "500 mg",
+        "directions": "1 tablet after lunch",
+        "prescriber": "Dr A. Banerjee",
+        "last_filled": "2026-12-01",
+        "days_supply": 30,
+        "next_refill": "2026-12-31",
+        "in_stock": false
+      }
+    ],
+    "labs": [
+      { "test": "HbA1c", "last_done": "2026-09-14", "repeat_days": 90, "lab": "Salt Lake Diagnostics" },
+      { "test": "Serum creatinine", "last_done": "2026-09-14", "repeat_days": 180, "lab": "Salt Lake Diagnostics" }
+    ],
+    "counter_notes": [
+      "Shelcal 500 is out of stock until 20 December.",
+      "A second paracetamol product was bought without a prescription on 9 December."
+    ]
+  }
+}

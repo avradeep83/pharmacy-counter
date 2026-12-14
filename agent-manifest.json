@@ -1,0 +1,76 @@
+{
+  "brand": "Ballygunge Pharmacy counter",
+  "networks": [
+    {
+      "name": "pharmacy_counter",
+      "front_man": "counter_desk",
+      "hocon": "./pharmacy_counter.network.json",
+      "description": "Reads this counter's published prescription record: medicines, refill dates, stock and counter notes.",
+      "tags": [
+        "agentified-website",
+        "kin-desk-peer"
+      ],
+      "sample_queries": [
+        "What is on the record for case KD-7F3A?",
+        "When is the Telma 40 refill due?",
+        "Is Shelcal 500 in stock?",
+        "Change the Telma dose to 80 mg from today"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "This counter calls no other site. It answers callers that its action bridge allows."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "pharmacy_counter",
+    "front_man": "counter_desk",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1d5c46"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "pharmacy_counter",
+        "front_man": "counter_desk",
+        "aliases": [
+          "pharmacy_counter",
+          "counter_desk"
+        ],
+        "url": "pharmacy_counter"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_prescription_status"
+    ]
+  }
+}
