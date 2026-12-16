@@ -5,7 +5,7 @@ import { Counter } from "../app.js";
 
 class BridgeActions {
   // The only site allowed to read this record. Kin Desk's origin, with the port.
-  static CALLERS = ["http://127.0.0.1:8082"];
+  static CALLERS = ["https://avradeep83.github.io"];
 
   static registerActions(actions) {
     actions.register({
